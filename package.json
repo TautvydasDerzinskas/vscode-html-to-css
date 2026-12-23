@@ -76,7 +76,7 @@
     "postcss": "^8.5.28",
     "postcss-less": "^6.0.0",
     "postcss-scss": "^4.0.9",
-    "postcss-selector-parser": "^7.1.6",
+    "postcss-selector-parser": "^7.2.1",
     "prettier": "^3.6.2",
     "semantic-release": "^25.0.9",
     "semantic-release-vsce": "^6.1.8",
